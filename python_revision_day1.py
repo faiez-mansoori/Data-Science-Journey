@@ -9795,6 +9795,106 @@ def analyze_students(data):
             lowest_marks = marks
 
         print("Name:", name)
+
+
+
+
+
+
+
+
+
+
+
+# ==================================================
+# DAY 29: STUDENT ATTENDANCE AND RESULT ANALYZER
+# Author: Faiez Mansoori
+# ==================================================
+
+students_day29 = {
+    "Rahul": {"marks": 85, "attendance": 92},
+    "Aman": {"marks": 72, "attendance": 80},
+    "Faiez": {"marks": 90, "attendance": 95},
+    "Karan": {"marks": 45, "attendance": 65},
+    "Arjun": {"marks": 60, "attendance": 75}
+}
+
+
+def calculate_grade(marks):
+    if marks >= 90:
+        return "A+"
+    elif marks >= 80:
+        return "A"
+    elif marks >= 70:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    elif marks >= 40:
+        return "D"
+    else:
+        return "Fail"
+
+
+def analyze_student(name, details):
+    marks = details["marks"]
+    attendance = details["attendance"]
+
+    average = marks
+    grade = calculate_grade(marks)
+
+    print("\nStudent Name:", name)
+    print("Marks:", marks)
+    print("Attendance:", str(attendance) + "%")
+    print("Grade:", grade)
+    print("Average Marks:", average)
+
+    if attendance >= 75:
+        print("Attendance Status: Eligible")
+    else:
+        print("Attendance Status: Short Attendance")
+
+
+print("=" * 45)
+print("STUDENT ATTENDANCE AND RESULT ANALYZER")
+print("=" * 45)
+
+total_marks = 0
+topper_name = ""
+highest_marks = -1
+
+for name, details in students_day29.items():
+
+    analyze_student(name, details)
+
+    total_marks += details["marks"]
+
+    if details["marks"] > highest_marks:
+        highest_marks = details["marks"]
+        topper_name = name
+
+average_marks = total_marks / len(students_day29)
+
+print("\n" + "=" * 45)
+print("FINAL CLASS REPORT")
+print("=" * 45)
+
+print("Total Students:", len(students_day29))
+print("Class Average:", average_marks)
+print("Class Topper:", topper_name)
+print("Highest Marks:", highest_marks)
+
+print("\nAnalysis Completed Successfully!")
+
+
+
+
+
+
+
+
+
+
+
         print("Marks:", marks)
         print("Grade:", grade)
         print("-" * 30)
