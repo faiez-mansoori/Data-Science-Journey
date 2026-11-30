@@ -9872,6 +9872,145 @@ for name, details in students_day29.items():
         highest_marks = details["marks"]
         topper_name = name
 
+
+
+
+
+
+
+
+
+# =====================================================
+# DAY 30: STUDENT DATA QUALITY ANALYZER
+# Author: Faiez Mansoori
+# Project: Data Science Journey
+# Date: 30 November 2026
+# =====================================================
+
+print("\n" + "=" * 55)
+print("       STUDENT DATA QUALITY ANALYZER")
+print("=" * 55)
+
+# Student Dataset
+day30_students = [
+    {"name": "Faiez", "marks": 85},
+    {"name": "Rahul", "marks": 72},
+    {"name": "Aman", "marks": 90},
+    {"name": "Priya", "marks": 65},
+    {"name": "Arjun", "marks": 38},
+    {"name": "Neha", "marks": 95},
+    {"name": "Rohit", "marks": 55}
+]
+
+# Function: Validate Data
+def day30_validate_data(students):
+    valid_records = []
+
+    for student in students:
+        marks = student["marks"]
+
+        if isinstance(marks, (int, float)) and 0 <= marks <= 100:
+            valid_records.append(student)
+
+    return valid_records
+
+
+# Function: Calculate Grade
+def day30_get_grade(marks):
+    if marks >= 90:
+        return "A+"
+    elif marks >= 80:
+        return "A"
+    elif marks >= 70:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    elif marks >= 40:
+        return "D"
+    else:
+        return "Fail"
+
+
+# Function: Calculate Average
+def day30_calculate_average(students):
+    if len(students) == 0:
+        return 0
+
+    total = 0
+
+    for student in students:
+        total += student["marks"]
+
+    return total / len(students)
+
+
+# Function: Find Topper
+def day30_find_topper(students):
+    return max(students, key=lambda x: x["marks"])
+
+
+# Function: Generate Report
+def day30_generate_report(students):
+
+    print("\nSTUDENT PERFORMANCE REPORT")
+    print("-" * 55)
+
+    for student in students:
+        name = student["name"]
+        marks = student["marks"]
+        grade = day30_get_grade(marks)
+
+        print(f"Name: {name}")
+        print(f"Marks: {marks}")
+        print(f"Grade: {grade}")
+        print("-" * 30)
+
+    average = day30_calculate_average(students)
+    topper = day30_find_topper(students)
+
+    print("\nFINAL DATA ANALYSIS")
+    print("-" * 55)
+
+    print("Total Students:", len(students))
+    print("Average Marks:", round(average, 2))
+    print("Topper:", topper["name"])
+    print("Highest Marks:", topper["marks"])
+
+    passed = 0
+    failed = 0
+
+    for student in students:
+        if student["marks"] >= 40:
+            passed += 1
+        else:
+            failed += 1
+
+    print("Passed Students:", passed)
+    print("Failed Students:", failed)
+
+    print("\nStudents Sorted By Marks:")
+
+    sorted_students = sorted(
+        students,
+        key=lambda x: x["marks"],
+        reverse=True
+    )
+
+    for student in sorted_students:
+        print(student["name"], ":", student["marks"])
+
+
+# Main Program
+if __name__ == "__main__":
+
+    valid_students = day30_validate_data(day30_students)
+
+    day30_generate_report(valid_students)
+
+    print("\n" + "=" * 55)
+    print("DAY 30 PROJECT COMPLETED SUCCESSFULLY")
+    print("=" * 55)
+
 average_marks = total_marks / len(students_day29)
 
 print("\n" + "=" * 45)
