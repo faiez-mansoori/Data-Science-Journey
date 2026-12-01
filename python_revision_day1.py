@@ -9994,6 +9994,95 @@ def day30_generate_report(students):
         students,
         key=lambda x: x["marks"],
         reverse=True
+
+
+
+
+
+
+
+
+
+
+
+
+
+# ==========================================
+# DAY 01 - NUMBER ANALYSIS PROJECT
+# Date: 01 December 2026
+# Author: Faiez Mansoori
+# ==========================================
+
+print("=" * 45)
+print("       NUMBER ANALYSIS SYSTEM")
+print("=" * 45)
+
+numbers = []
+
+n = int(input("How many numbers do you want? "))
+
+for i in range(n):
+    num = int(input("Enter number: "))
+    numbers.append(num)
+
+print("\nAll Numbers:", numbers)
+
+# Find Maximum
+maximum = numbers[0]
+
+for num in numbers:
+    if num > maximum:
+        maximum = num
+
+print("Maximum Number:", maximum)
+
+# Find Minimum
+minimum = numbers[0]
+
+for num in numbers:
+    if num < minimum:
+        minimum = num
+
+print("Minimum Number:", minimum)
+
+# Even and Odd Count
+even_count = 0
+odd_count = 0
+
+for num in numbers:
+    if num % 2 == 0:
+        even_count += 1
+    else:
+        odd_count += 1
+
+print("Even Numbers:", even_count)
+print("Odd Numbers:", odd_count)
+
+# Calculate Sum and Average
+total = 0
+
+for num in numbers:
+    total += num
+
+average = total / n
+
+print("Total Sum:", total)
+print("Average:", average)
+
+print("=" * 45)
+print("       ANALYSIS COMPLETED")
+print("=" * 45)
+
+
+
+
+
+
+
+
+
+
+
     )
 
     for student in sorted_students:
