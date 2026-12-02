@@ -10066,6 +10066,8 @@ for num in numbers:
 
 average = total / n
 
+
+
 print("Total Sum:", total)
 print("Average:", average)
 
@@ -10087,6 +10089,7 @@ print("=" * 45)
 
     for student in sorted_students:
         print(student["name"], ":", student["marks"])
+
 
 
 # Main Program
@@ -10148,7 +10151,55 @@ print("=" * 55)
 
 
 
+# ==========================================
+# DAY 02 DECEMBER 2026
+# STUDENT MARKS ANALYSIS SYSTEM
+# ==========================================
 
+print("=" * 45)
+print("       STUDENT MARKS ANALYSIS")
+print("=" * 45)
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Rohit": 65,
+    "Karan": 38
+}
+
+total_marks = 0
+pass_count = 0
+fail_count = 0
+
+for name, marks in students.items():
+
+    print("\nStudent:", name)
+    print("Marks:", marks)
+
+    total_marks += marks
+
+    if marks >= 40:
+        print("Result: PASS")
+        pass_count += 1
+    else:
+        print("Result: FAIL")
+        fail_count += 1
+
+average = total_marks / len(students)
+
+print("\n" + "=" * 45)
+print("       FINAL ANALYSIS")
+print("=" * 45)
+
+print("Total Students:", len(students))
+print("Total Marks:", total_marks)
+print("Average Marks:", average)
+print("Passed Students:", pass_count)
+print("Failed Students:", fail_count)
+
+print("=" * 45)
+print("Analysis Completed Successfully!")s
 
 
 
