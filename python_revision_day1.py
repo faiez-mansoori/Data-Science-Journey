@@ -10203,6 +10203,52 @@ print("Analysis Completed Successfully!")s
 
 
 
+# Day 04 - Python Revision
+# Topic: Number Analysis Using Loops
+
+print("=" * 40)
+print("NUMBER ANALYSIS SYSTEM")
+print("=" * 40)
+
+numbers = [10, 25, 30, 45, 50, 65, 70, 85, 90]
+
+even_numbers = []
+odd_numbers = []
+
+for num in numbers:
+    if num % 2 == 0:
+        even_numbers.append(num)
+    else:
+        odd_numbers.append(num)
+
+print("All Numbers:", numbers)
+print("Even Numbers:", even_numbers)
+print("Odd Numbers:", odd_numbers)
+
+total = 0
+
+for num in numbers:
+    total += num
+
+print("Total:", total)
+print("Count:", len(numbers))
+print("Average:", total / len(numbers))
+
+print("=" * 40)
+print("Analysis Completed Successfully!")
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
