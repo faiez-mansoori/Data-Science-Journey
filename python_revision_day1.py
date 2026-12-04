@@ -1,4 +1,4 @@
-{
+s{
  "cells": [
   {
    "cell_type": "code",
@@ -10237,6 +10237,59 @@ print("Average:", total / len(numbers))
 print("=" * 40)
 print("Analysis Completed Successfully!")
 print("=" * 40)
+
+
+
+
+
+# =====================================
+# Day 04 - Python Revision
+# Date: 04-12-2026
+# =====================================
+
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 35)
+
+students = ["Faiez", "Rahul", "Aman", "Sahil"]
+
+marks = [85, 72, 90, 65]
+
+for i in range(len(students)):
+
+    print("Student:", students[i])
+    print("Marks:", marks[i])
+
+    if marks[i] >= 90:
+        print("Grade: A+")
+
+    elif marks[i] >= 80:
+        print("Grade: A")
+
+    elif marks[i] >= 70:
+        print("Grade: B")
+
+    elif marks[i] >= 60:
+        print("Grade: C")
+
+    else:
+        print("Grade: Fail")
+
+    print("-" * 25)
+
+print("Total Students:", len(students))
+print("Highest Marks:", max(marks))
+print("Lowest Marks:", min(marks))
+print("Average Marks:", sum(marks) / len(marks))
+
+
+
+
+
+
+
+
+
+
 
 
 
