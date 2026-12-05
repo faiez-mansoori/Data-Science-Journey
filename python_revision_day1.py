@@ -10329,6 +10329,53 @@ print("Thank You for Using This Program!")
 
 
 
+print("=" * 40)
+print("   EMPLOYEE SALARY ANALYSIS")
+print("=" * 40)
+
+employees = {}
+
+n = int(input("Enter number of employees: "))
+
+for i in range(n):
+    name = input("Enter employee name: ")
+    salary = int(input("Enter salary: "))
+
+    employees[name] = salary
+
+print("\nEMPLOYEE DETAILS")
+
+for name, salary in employees.items():
+    print(name, ":", salary)
+
+total_salary = sum(employees.values())
+average_salary = total_salary / n
+
+print("\nTotal Salary:", total_salary)
+print("Average Salary:", average_salary)
+
+highest_paid = max(employees, key=employees.get)
+
+print("Highest Paid Employee:", highest_paid)
+print("Highest Salary:", employees[highest_paid])
+
+print("=" * 40)
+print("ANALYSIS COMPLETED")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
