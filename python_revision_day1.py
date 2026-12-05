@@ -10289,6 +10289,47 @@ print("Average Marks:", sum(marks) / len(marks))
 
 
 
+# Day 5 - Python Revision
+# Topic: Number Analysis System
+
+print("=" * 40)
+print("       NUMBER ANALYSIS SYSTEM")
+print("=" * 40)
+
+num = int(input("Enter a number: "))
+
+if num > 0:
+    print("Number is Positive")
+
+elif num < 0:
+    print("Number is Negative")
+
+else:
+    print("Number is Zero")
+
+if num % 2 == 0:
+    print("Number is Even")
+
+else:
+    print("Number is Odd")
+
+print("-" * 40)
+
+print("Multiplication Table")
+
+for i in range(1, 11):
+    print(num, "x", i, "=", num * i)
+
+print("=" * 40)
+print("Thank You for Using This Program!")
+
+
+
+
+
+
+
+
 
 
 
