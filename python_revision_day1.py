@@ -10371,6 +10371,51 @@ print("ANALYSIS COMPLETED")
 
 
 
+# Day 6 - Python Revision
+# Topic: Functions + Loops + Conditions
+
+def calculate_grade(marks):
+
+    if marks >= 90:
+        return "A+"
+    elif marks >= 80:
+        return "A"
+    elif marks >= 70:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    elif marks >= 40:
+        return "D"
+    else:
+        return "Fail"
+
+
+students = ["Faiez", "Rahul", "Aman", "Sahil"]
+marks = [95, 82, 74, 35]
+
+print("STUDENT PERFORMANCE REPORT")
+print("=" * 35)
+
+for i in range(len(students)):
+
+    grade = calculate_grade(marks[i])
+
+    print("Name:", students[i])
+    print("Marks:", marks[i])
+    print("Grade:", grade)
+    print("-" * 35)
+
+print("Analysis Completed!")
+
+
+
+
+
+
+
+
+
+
 
 
 
