@@ -10414,6 +10414,66 @@ print("Analysis Completed!")
 
 
 
+# Day 07 - List and Dictionary Revision
+# Date: 07-12-2026
+
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 35)
+
+students = ["Faiez", "Rahul", "Aman", "Sahil"]
+
+marks = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sahil": 65
+}
+
+print("\nStudent Names:")
+
+for name in students:
+    print(name)
+
+print("\nStudent Marks:")
+
+for name, score in marks.items():
+    print(name, ":", score)
+
+print("\nPerformance Report:")
+
+for name, score in marks.items():
+
+    if score >= 80:
+        print(name, "- Excellent")
+
+    elif score >= 60:
+        print(name, "- Good")
+
+    else:
+        print(name, "- Needs Improvement")
+
+average = sum(marks.values()) / len(marks)
+
+print("\nAverage Marks:", average)
+
+topper = max(marks, key=marks.get)
+
+print("Topper:", topper)
+print("Highest Marks:", marks[topper])
+
+print("=" * 35)
+print("END OF DAY 07")
+S
+
+
+
+
+
+
+
+
+
+
 
 
 
