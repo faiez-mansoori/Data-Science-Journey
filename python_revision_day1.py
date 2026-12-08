@@ -10467,6 +10467,41 @@ S
 
 
 
+# Day 08 - Student Marks Analysis
+# Date: 08-12-2026
+
+students = ["Faiez", "Rahul", "Aman", "Rohit", "Aman"]
+
+marks = [85, 72, 90, 65, 78]
+
+print("=" * 35)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 35)
+
+total = 0
+
+for i in range(len(students)):
+    print(students[i], ":", marks[i])
+
+    total = total + marks[i]
+
+average = total / len(marks)
+
+print("-" * 35)
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("Highest Marks:", max(marks))
+print("Lowest Marks:", min(marks))
+
+print("=" * 35)
+print("Analysis Completed Successfully")
+
+
+
+
+
+
+
 
 
 
