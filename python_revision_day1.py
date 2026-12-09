@@ -10499,6 +10499,63 @@ print("Analysis Completed Successfully")
 
 
 
+# =====================================
+# Day 09 December 2026
+# Topic: Functions and Loops Revision
+# =====================================
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+
+def calculate_total(marks):
+    total = sum(marks)
+    return total
+
+
+def calculate_average(marks):
+    return sum(marks) / len(marks)
+
+
+def check_result(average):
+    if average >= 90:
+        return "Excellent"
+    elif average >= 75:
+        return "Very Good"
+    elif average >= 40:
+        return "Pass"
+    else:
+        return "Fail"
+
+
+students = {
+    "Faiez": [85, 90, 78, 88, 92],
+    "Rahul": [70, 65, 80, 75, 72],
+    "Aman": [35, 40, 30, 45, 38]
+}
+
+
+for name, marks in students.items():
+
+    total = calculate_total(marks)
+    average = calculate_average(marks)
+    result = check_result(average)
+
+    print("\nStudent:", name)
+    print("Marks:", marks)
+    print("Total:", total)
+    print("Average:", round(average, 2))
+    print("Result:", result)
+
+print("\nAnalysis Completed!")
+
+
+
+
+
+
+
 
 
 
