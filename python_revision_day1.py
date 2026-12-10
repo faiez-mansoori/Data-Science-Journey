@@ -10536,6 +10536,48 @@ students = {
 }
 
 
+
+
+
+# Day 10 - Student Marks Analysis
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+students = ["Faiez", "Rahul", "Aman", "Rohit"]
+marks = [85, 72, 90, 65]
+
+for i in range(len(students)):
+
+    print("\nStudent:", students[i])
+    print("Marks:", marks[i])
+
+    if marks[i] >= 90:
+        print("Grade: A+")
+
+    elif marks[i] >= 80:
+        print("Grade: A")
+
+    elif marks[i] >= 70:
+        print("Grade: B")
+
+    elif marks[i] >= 60:
+        print("Grade: C")
+
+    else:
+        print("Grade: Fail")
+
+print("\nAnalysis Completed!")
+
+
+
+
+
+
+
+
+
 for name, marks in students.items():
 
     total = calculate_total(marks)
