@@ -10577,6 +10577,55 @@ print("\nAnalysis Completed!")
 
 
 
+# Day 11 - Student Marks Analysis
+# Date: 11 December 2026
+
+print("=" * 40)
+print("STUDENT MARKS ANALYSIS SYSTEM")
+print("=" * 40)
+
+students = {
+    "Rahul": 85,
+    "Aman": 72,
+    "Faiez": 90,
+    "Rohit": 65,
+    "Ankit": 78
+}
+
+total = 0
+
+for name, marks in students.items():
+    total += marks
+
+    if marks >= 80:
+        grade = "A"
+    elif marks >= 60:
+        grade = "B"
+    elif marks >= 40:
+        grade = "C"
+    else:
+        grade = "Fail"
+
+    print(name, "Marks:", marks, "Grade:", grade)
+
+average = total / len(students)
+
+print("-" * 40)
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("Topper:", max(students, key=students.get))
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
+
 
 for name, marks in students.items():
 
