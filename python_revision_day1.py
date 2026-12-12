@@ -10647,6 +10647,53 @@ print("\nAnalysis Completed!")
 
 
 
+# Day 12 - December 2026
+# Topic: Functions and Loops Revision
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+def calculate_average(marks):
+    total = sum(marks)
+    average = total / len(marks)
+    return average
+
+
+students = {
+    "Faiez": [85, 90, 88],
+    "Rahul": [72, 75, 80],
+    "Aman": [60, 65, 70]
+}
+
+for name, marks in students.items():
+
+    average = calculate_average(marks)
+
+    print("\nStudent:", name)
+    print("Marks:", marks)
+    print("Average:", average)
+
+    if average >= 85:
+        print("Grade: A")
+    elif average >= 70:
+        print("Grade: B")
+    elif average >= 60:
+        print("Grade: C")
+    else:
+        print("Grade: D")
+
+print("\nAnalysis Completed Successfully!")
+
+
+
+
+
+
+
+
+
+
 
 
 
