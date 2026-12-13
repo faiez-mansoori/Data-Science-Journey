@@ -10699,6 +10699,46 @@ print("\nAnalysis Completed Successfully!")
 
 
 
+# ==========================================
+# DAY 13 - PYTHON REVISION
+# Topic: List Data Analysis
+# ==========================================
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+students = ["Faiez", "Rahul", "Aman", "Rohit"]
+marks = [85, 72, 90, 65]
+
+# Display student records
+for i in range(len(students)):
+    print(students[i], ":", marks[i])
+
+# Calculate total marks
+total = sum(marks)
+
+# Calculate average marks
+average = total / len(marks)
+
+# Find highest and lowest marks
+highest = max(marks)
+lowest = min(marks)
+
+print("-" * 40)
+print("Total Marks:", total)
+print("Average Marks:", average)
+print("Highest Marks:", highest)
+print("Lowest Marks:", lowest)
+
+# Find topper
+topper_index = marks.index(highest)
+print("Class Topper:", students[topper_index])
+
+print("=" * 40)
+print("Analysis Completed Successfully!")
+print("=" * 40)
+
 
 
 
