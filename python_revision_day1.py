@@ -10745,6 +10745,52 @@ print("=" * 40)
 
 
 
+# =====================================
+# DAY 15 - Student Marks Analysis
+# =====================================
+
+print("=" * 40)
+print("STUDENT MARKS ANALYSIS")
+print("=" * 40)
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Arjun": 65
+}
+
+for name, marks in students.items():
+
+    if marks >= 90:
+        grade = "A+"
+
+    elif marks >= 80:
+        grade = "A"
+
+    elif marks >= 70:
+        grade = "B"
+
+    elif marks >= 60:
+        grade = "C"
+
+    else:
+        grade = "Fail"
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 30)
+
+print("Analysis Completed!")
+
+
+
+
+
+
+
+
 
 
 
