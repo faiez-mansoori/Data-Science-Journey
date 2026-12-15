@@ -10786,6 +10786,51 @@ print("Analysis Completed!")
 
 
 
+# ==================================
+# Day 15 - Python Revision
+# Topic: Student Performance Analysis
+# ==================================
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Rohit": 65,
+    "Karan": 38
+}
+
+print("STUDENT PERFORMANCE REPORT")
+print("=" * 35)
+
+for name, marks in students.items():
+
+    if marks >= 90:
+        grade = "A+"
+    elif marks >= 80:
+        grade = "A"
+    elif marks >= 70:
+        grade = "B"
+    elif marks >= 60:
+        grade = "C"
+    elif marks >= 40:
+        grade = "D"
+    else:
+        grade = "Fail"
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 25)
+
+average = sum(students.values()) / len(students)
+
+print("Class Average:", average)
+print("Total Students:", len(students))
+
+
+
+
+
 
 
 
