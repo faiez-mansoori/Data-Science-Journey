@@ -10831,6 +10831,47 @@ print("Total Students:", len(students))
 
 
 
+# Day 16 - Python Revision
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+students = ["Faiez", "Rahul", "Aman", "Rohit"]
+
+marks = [85, 72, 90, 65]
+
+for i in range(len(students)):
+    print("Name:", students[i])
+    print("Marks:", marks[i])
+
+    if marks[i] >= 80:
+        print("Grade: A")
+    elif marks[i] >= 70:
+        print("Grade: B")
+    elif marks[i] >= 60:
+        print("Grade: C")
+    else:
+        print("Grade: D")
+
+    print("-" * 30)
+
+average = sum(marks) / len(marks)
+
+print("Average Marks:", average)
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
