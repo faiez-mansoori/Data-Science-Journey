@@ -10867,6 +10867,50 @@ print("=" * 40)
 
 
 
+# Day 17 - Student Performance Analysis
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sahil": 65,
+    "Arman": 45
+}
+
+for name, marks in students.items():
+
+    if marks >= 90:
+        grade = "A+"
+    elif marks >= 80:
+        grade = "A"
+    elif marks >= 70:
+        grade = "B"
+    elif marks >= 60:
+        grade = "C"
+    elif marks >= 40:
+        grade = "D"
+    else:
+        grade = "Fail"
+
+    print(name, ":", marks, "Grade:", grade)
+
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
