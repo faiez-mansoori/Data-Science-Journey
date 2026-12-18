@@ -10902,6 +10902,44 @@ print("=" * 40)
 
 
 
+# Day 18 - Student Performance Analysis
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+students = ["Faiez", "Rahul", "Aman", "Rohit"]
+
+marks = [85, 72, 90, 65]
+
+for i in range(len(students)):
+
+    print("Name:", students[i])
+    print("Marks:", marks[i])
+
+    if marks[i] >= 80:
+        print("Grade: A")
+    elif marks[i] >= 60:
+        print("Grade: B")
+    else:
+        print("Grade: C")
+
+    print("-" * 30)
+
+average = sum(marks) / len(marks)
+
+print("Class Average:", average)
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
 
 
 
