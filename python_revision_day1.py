@@ -10937,6 +10937,49 @@ print("=" * 40)
 
 
 
+# Day 19 - Student Performance Analysis
+
+print("=" * 40)
+print("STUDENT PERFORMANCE REPORT")
+print("=" * 40)
+
+name = input("Enter Student Name: ")
+
+marks = []
+
+for i in range(1, 6):
+    mark = float(input(f"Enter Subject {i} Marks: "))
+    marks.append(mark)
+
+total = sum(marks)
+average = total / len(marks)
+
+print("\nStudent Name:", name)
+print("Total Marks:", total)
+print("Average Marks:", average)
+
+if average >= 90:
+    print("Grade: A+")
+elif average >= 80:
+    print("Grade: A")
+elif average >= 70:
+    print("Grade: B")
+elif average >= 60:
+    print("Grade: C")
+elif average >= 40:
+    print("Grade: D")
+else:
+    print("Grade: Fail")
+
+print("=" * 40)
+
+
+
+
+
+
+
+
 
 
 
