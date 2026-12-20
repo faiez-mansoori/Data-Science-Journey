@@ -10952,6 +10952,62 @@ for i in range(1, 6):
     marks.append(mark)
 
 total = sum(marks)
+
+
+
+
+
+
+# Day 20 - Python Revision
+# Topic: Student Result Management
+
+print("=" * 40)
+print("STUDENT RESULT MANAGEMENT")
+print("=" * 40)
+
+name = input("Enter student name: ")
+
+marks1 = int(input("Enter Python marks: "))
+marks2 = int(input("Enter SQL marks: "))
+marks3 = int(input("Enter Maths marks: "))
+
+total = marks1 + marks2 + marks3
+percentage = total / 3
+
+print("\nStudent Name:", name)
+print("Total Marks:", total)
+print("Percentage:", percentage)
+
+if percentage >= 90:
+    print("Grade: A+")
+elif percentage >= 80:
+    print("Grade: A")
+elif percentage >= 70:
+    print("Grade: B")
+elif percentage >= 60:
+    print("Grade: C")
+elif percentage >= 40:
+    print("Grade: D")
+else:
+    print("Result: Fail")
+
+print("=" * 40)
+print("THANK YOU")
+print("=" * 40)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 average = total / len(marks)
 
 print("\nStudent Name:", name)
