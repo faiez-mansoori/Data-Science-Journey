@@ -10997,6 +10997,48 @@ print("=" * 40)
 
 
 
+# Day 21 - List Data Analysis
+
+marks = [85, 72, 90, 65, 78, 95, 88]
+
+print("Student Marks:", marks)
+
+print("Total Marks:", sum(marks))
+print("Average Marks:", sum(marks) / len(marks))
+print("Highest Marks:", max(marks))
+print("Lowest Marks:", min(marks))
+
+passed = 0
+failed = 0
+
+for mark in marks:
+    if mark >= 40:
+        passed += 1
+    else:
+        failed += 1
+
+print("Total Passed:", passed)
+print("Total Failed:", failed)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
