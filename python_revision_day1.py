@@ -1,6 +1,3 @@
-
-
-
 s{
  "cells": [
   {
@@ -11022,6 +11019,131 @@ for mark in marks:
 
 print("Total Passed:", passed)
 print("Total Failed:", failed)
+
+
+
+
+
+
+
+
+
+# =====================================
+# DAY 22 - STUDENT MARKS ANALYSIS
+# =====================================
+
+print("=" * 40)
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 40)
+
+name = input("Enter student name: ")
+
+marks = []
+
+for i in range(1, 6):
+    mark = int(input(f"Enter subject {i} marks: "))
+    marks.append(mark)
+
+total = sum(marks)
+percentage = total / 5
+
+print("\nStudent Name:", name)
+print("Subject Marks:", marks)
+print("Total Marks:", total)
+print("Percentage:", percentage)
+
+if percentage >= 90:
+    grade = "A+"
+elif percentage >= 80:
+    grade = "A"
+elif percentage >= 70:
+    grade = "B"
+elif percentage >= 60:
+    grade = "C"
+elif percentage >= 40:
+    grade = "D"
+else:
+    grade = "Fail"
+
+print("Grade:", grade)
+
+if percentage >= 40:
+    print("Result: PASS")
+else:
+    print("Result: FAIL")
+
+print("=" * 40)
+print("THANK YOU")
+print("=" * 40)
+
+
+
+# Day 23 - Student Performance Analysis
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sana": 65,
+    "Arman": 48
+}
+
+print("STUDENT PERFORMANCE REPORT")
+print("-" * 35)
+
+for name, marks in students.items():
+
+    if marks >= 90:
+        grade = "A+"
+    elif marks >= 80:
+        grade = "A"
+    elif marks >= 70:
+        grade = "B"
+    elif marks >= 60:
+        grade = "C"
+    elif marks >= 40:
+        grade = "D"
+    else:
+        grade = "Fail"
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 20)
+
+average = sum(students.values()) / len(students)
+
+print("Average Marks:", average)
+print("Total Students:", len(students))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
