@@ -11158,6 +11158,48 @@ for name, marks in students.items():
 
 
 
+# Date: 25-12-2026
+# Topic: Student Result Management
+
+def calculate_result(name, marks):
+    total = sum(marks)
+    percentage = total / len(marks)
+
+    print("Student Name:", name)
+    print("Total Marks:", total)
+    print("Percentage:", percentage)
+
+    if percentage >= 90:
+        print("Grade: A+")
+    elif percentage >= 80:
+        print("Grade: A")
+    elif percentage >= 70:
+        print("Grade: B")
+    elif percentage >= 60:
+        print("Grade: C")
+    else:
+        print("Grade: Needs Improvement")
+
+
+calculate_result("Faiez", [85, 90, 78, 88, 92])
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
