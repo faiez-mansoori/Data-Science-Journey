@@ -11189,6 +11189,74 @@ calculate_result("Faiez", [85, 90, 78, 88, 92])
 
 
 
+# ==========================================
+# DAY 26 - STUDENT PERFORMANCE ANALYSIS
+# ==========================================
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sahil": 65,
+    "Arjun": 48
+}
+
+def calculate_grade(marks):
+
+    if marks >= 90:
+        return "A+"
+    elif marks >= 80:
+        return "A"
+    elif marks >= 70:
+        return "B"
+    elif marks >= 60:
+        return "C"
+    elif marks >= 40:
+        return "D"
+    else:
+        return "Fail"
+
+
+print("STUDENT PERFORMANCE REPORT")
+print("=" * 35)
+
+for name, marks in students.items():
+
+    grade = calculate_grade(marks)
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 35)
+
+average = sum(students.values()) / len(students)
+
+print("Class Average:", average)
+print("Total Students:", len(students))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
