@@ -11240,6 +11240,35 @@ print("Total Students:", len(students))
 
 
 
+cd /d C:\GitHub\Data-Science-Journey
+
+git status
+
+git add Day_01_Python.ipynb python_revision_day1.py
+
+git commit -m "Updated Data Science Python Practice"
+
+git push origin main
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
