@@ -11256,6 +11256,46 @@ git push origin main
 
 
 
+print("\nDAY 28 - DATA SCIENCE")
+
+students = {
+    "Faiez": 85,
+    "Rahul": 75,
+    "Aman": 90,
+    "Rohit": 65
+}
+
+print("\nStudent Marks:")
+
+for name, marks in students.items():
+    print(name, ":", marks)
+
+average = sum(students.values()) / len(students)
+
+print("\nClass Average:", average)
+
+topper = max(students, key=students.get)
+
+print("Class Topper:", topper)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
