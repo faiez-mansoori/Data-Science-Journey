@@ -11260,6 +11260,69 @@ print("\nDAY 28 - DATA SCIENCE")
 
 students = {
     "Faiez": 85,
+
+
+
+
+
+
+
+# ==========================================
+# DAY 29 - STUDENT MARKS ANALYSIS
+# Data Science Journey - Faiez
+# ==========================================
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sahil": 65,
+    "Arman": 78
+}
+
+print("\n===== STUDENT MARKS ANALYSIS =====")
+
+# Display all students
+for name, marks in students.items():
+    print(name, ":", marks)
+
+# Calculate total marks
+total = sum(students.values())
+
+# Calculate average marks
+average = total / len(students)
+
+# Find highest marks
+highest = max(students.values())
+
+# Find lowest marks
+lowest = min(students.values())
+
+print("\nTotal Marks:", total)
+print("Average Marks:", average)
+print("Highest Marks:", highest)
+print("Lowest Marks:", lowest)
+
+# Find students who scored above 75
+print("\nStudents Scoring Above 75:")
+
+for name, marks in students.items():
+    if marks > 75:
+        print(name, marks)
+
+print("\n===== ANALYSIS COMPLETED =====")
+
+
+
+
+
+
+
+
+
+
+
+
     "Rahul": 75,
     "Aman": 90,
     "Rohit": 65
