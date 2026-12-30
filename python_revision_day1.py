@@ -11345,6 +11345,47 @@ print("Class Topper:", topper)
 
 
 
+# Day 30 - Student Marks Analysis
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sahil": 65,
+    "Arman": 78
+}
+
+print("STUDENT PERFORMANCE ANALYSIS")
+print("=" * 35)
+
+total_marks = 0
+
+for name, marks in students.items():
+
+    total_marks += marks
+
+    if marks >= 80:
+        grade = "A"
+    elif marks >= 60:
+        grade = "B"
+    else:
+        grade = "C"
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 20)
+
+average = total_marks / len(students)
+
+print("Total Marks:", total_marks)
+print("Average Marks:", average)S
+
+
+
+
+
+
 
 
 
