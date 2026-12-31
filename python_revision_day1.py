@@ -11387,6 +11387,60 @@ print("Average Marks:", average)S
 
 
 
+# =====================================
+# Day 31 - Student Performance Analysis
+# =====================================
+
+students = {
+    "Faiez": 85,
+    "Rahul": 72,
+    "Aman": 90,
+    "Sameer": 65,
+    "Arman": 38
+}
+
+print("STUDENT PERFORMANCE REPORT")
+print("=" * 35)
+
+for name, marks in students.items():
+
+    if marks >= 90:
+        grade = "A+"
+    elif marks >= 80:
+        grade = "A"
+    elif marks >= 70:
+        grade = "B"
+    elif marks >= 60:
+        grade = "C"
+    else:
+        grade = "Fail"
+
+    print("Name:", name)
+    print("Marks:", marks)
+    print("Grade:", grade)
+    print("-" * 35)
+
+average = sum(students.values()) / len(students)
+
+print("Class Average:", average)
+print("Highest Marks:", max(students.values()))
+print("Lowest Marks:", min(students.values()))s
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
